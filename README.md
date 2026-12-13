@@ -1,14 +1,1 @@
-# Chroma Core
-Chroma Core is a 2D top down arcade game where players have to switch between colors to collect matching CORE SHARDS. The main challenge is getting the right color at the right time while avoiding mistakes.
-Players use color switching to match the shards on the screen. Collecting the wrong shard can cost a life. You start with three lives, so you have to pay attention and make each move count.
-The game focuses on quick reactions and knowing when to switch colors. As you play, you have to stay focused and react quickly to collect as many matching shards as possible.
- Main Features
-2D top down arcade gameplay
-Color switching mechanic
-Collect CORE SHARDS that match your current colo
-Three lives
-Keyboard controls
-Custom audio
-Unity editor tools
- How to Play
-Switch your color to match the CORE SHARDS before collecting them. Try to collect as many matching shards as possible without losing all three lives.
+chroma core  is a 2D top down arcade game where players have to switch to colors to get matching core shards. The main challenge is getting the right color at the right time while not making mistakes. Players use color switching shards on the screen. Collecting the wrong shard can cost you a life. You start with three lives so you have to pay attention and make each move count. The game focused on fast reactions and knowing when to change colors as you play you gotta stay focused and react quickly to get as many matching shards as you can get. Main features 2D top down arcade gameplay color switching and collect core shards that match your current color three lives key bored controls custom audio tools how to play switch your color to match the core shards before getting them and trying to collect as many shards as you can get with out losing all three lives
